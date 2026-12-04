@@ -1,3 +1,4 @@
+
 pipeline {
     agent any
 
@@ -10,13 +11,13 @@ pipeline {
 
         stage('Static Verification') {
             steps {
-                bat 'mvn validate'
+                bat '"C:\\apache-maven-3.10.2\\bin\\mvn.cmd" validate'
             }
         }
 
         stage('Compilation & Automated Testing') {
             steps {
-                bat 'mvn clean package'
+                bat '"C:\\apache-maven-3.10.2\\bin\\mvn.cmd" clean package'
             }
         }
     }
